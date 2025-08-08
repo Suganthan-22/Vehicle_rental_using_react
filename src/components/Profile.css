@@ -1,0 +1,141 @@
+/* Full page background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://images.unsplash.com/photo-1519125323398-675f0ddb6308') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+}
+
+/* Profile Container */
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 40px auto;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  animation: fadeInScale 0.8s ease-in-out;
+}
+
+/* Profile Details */
+.profileDetails h1 {
+  font-size: 28px;
+  color: #4da6ff;
+  margin-bottom: 10px;
+}
+
+.profileDetails p {
+  font-size: 16px;
+  color: #ddd;
+  margin: 8px 0;
+}
+
+.profileDetails strong {
+  color: #fff;
+}
+
+/* Logout Button */
+.profile-container button {
+  margin-top: 15px;
+  padding: 12px 24px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.profile-container button:hover {
+  background: rgba(0, 0, 0, 0.8);
+  box-shadow: 0 0 10px white;
+  transform: scale(1.05);
+}
+
+/* Vehicles Section */
+.userVehicles {
+  margin: 50px auto;
+  max-width: 1200px;
+  text-align: center;
+}
+
+.userVehicles h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #4da6ff;
+}
+
+/* Vehicle Cards - Glassmorphic */
+.vehicleCard {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 14px;
+  padding: 20px;
+  width: 280px;
+  display: inline-block;
+  margin: 15px;
+  text-align: left;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.vehicleCard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.vehicleCard h3 {
+  font-size: 20px;
+  color: #4da6ff;
+}
+
+.vehicleCard p {
+  font-size: 14px;
+  margin: 6px 0;
+  color: #ddd;
+}
+
+/* Vehicle Buttons */
+.vehicleCard button {
+  display: inline-block;
+  margin: 8px 6px 0 0;
+  padding: 10px 14px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  transition: 0.3s ease;
+}
+
+.vehicleCard button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+/* Animation */
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

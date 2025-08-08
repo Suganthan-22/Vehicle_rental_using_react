@@ -1,0 +1,103 @@
+/* Background container with BMW image */
+.signup-container {
+  width: 100vw;
+  height: 100vh;
+  background-image: url('../Assets/signUpLogo.png'); /* BMW headlight image */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black; /* Fallback if image doesn't load */
+}
+
+/* Glassmorphism form */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+  width: 350px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  animation: fadeInScale 0.8s ease-in-out; /* Animation applied */
+}
+
+/* Title styling */
+.signup-title {
+  margin-bottom: 25px;
+  text-align: center;
+  font-size: 28px;
+  color: #fff;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Labels */
+.signup-label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ccc;
+}
+
+/* Input fields */
+.signup-input {
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.signup-input::placeholder {
+  color: #aaa;
+}
+
+.signup-input:focus {
+  border-color: #fff;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+}
+
+/* Buttons */
+.signup-button,
+.Already-user {
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 10px;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.4);
+}
+
+/* Hover effect with glowing */
+.signup-button:hover,
+.Already-user:hover {
+  background: #111; /* Slightly lighter black */
+  box-shadow: 0 0 12px white;
+  transform: scale(1.05);
+}
+
+/* Animation for smooth entry */
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

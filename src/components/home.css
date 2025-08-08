@@ -1,0 +1,118 @@
+/* Home page background wrapper */
+.home-bg {
+  width: 100vw;
+  min-height: 100vh;
+  background: url('https://images.unsplash.com/photo-1502877338535-766e1452684a') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  
+  background-size: cover;
+  color: white;
+}
+
+/* Search bar styling */
+.searchbar {
+  display: block;
+  margin: 30px auto;
+  width: 50%;
+  max-width: 400px;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 16px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.searchbar::placeholder {
+  color: #bbb;
+}
+
+.searchbar:focus {
+  border-color: #fff;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.5);
+}
+
+/* Vehicles container */
+.vehicles-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 40px;
+}
+
+/* Glassmorphic vehicle card */
+.vehicle-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 16px;
+  padding: 20px;
+  width: 280px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: white;
+}
+
+.vehicle-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+}
+
+/* Vehicle title */
+.vehicle-card h3 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #4da6ff; /* Accent color */
+  margin-bottom: 12px;
+  text-transform: capitalize;
+}
+
+/* Vehicle details */
+.vehicle-card p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.vehicle-card strong {
+  color: #fff;
+}
+
+/* Rent button */
+.rent-button {
+  margin-top: 15px;
+  padding: 14px;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.4);
+  transition: all 0.3s ease;
+}
+
+.rent-button:hover {
+  background: rgba(0, 0, 0, 0.85);
+  box-shadow: 0 0 14px white;
+  transform: scale(1.05);
+}
